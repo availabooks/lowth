@@ -1,9 +1,67 @@
 {
-  "title": "A Short Introduction to English Grammar",
+  "title": "A Short Introduction to English Grammar: With Critical Notes",
   "authors": [
     "Gove Allen"
   ],
   "appSlug": "lowth",
   "pagesProjectName": "book-lowth",
-  "cloudflareAccountId": "0bfdb544606ce71a8c67be03fabd48ee"
+  "cloudflareAccountId": "0bfdb544606ce71a8c67be03fabd48ee",
+  "versions": {
+    "default": {
+      "chapters": [
+        {
+          "id": "title-and-preface",
+          "title": "Title Page &amp; Preface",
+          "filename": "1.html"
+        },
+        {
+          "id": "grammar",
+          "title": "Grammar",
+          "filename": "2.html"
+        },
+        {
+          "id": "letters",
+          "title": "Letters",
+          "filename": "3.html"
+        },
+        {
+          "id": "syllables",
+          "title": "Syllables",
+          "filename": "4.html"
+        },
+        {
+          "id": "words",
+          "title": "Words",
+          "filename": "5.html"
+        },
+        {
+          "id": "sentences",
+          "title": "Sentences",
+          "filename": "6.html"
+        },
+        {
+          "id": "punctuation",
+          "title": "Punctuation",
+          "filename": "7.html"
+        },
+        {
+          "id": "praxis",
+          "title": "A Praxis",
+          "filename": "8.html"
+        },
+        {
+          "id": "footnotes",
+          "title": "Footnotes",
+          "filename": "9.html"
+        },
+        {
+          "id": "errata",
+          "title": "Errata",
+          "filename": "10.html"
+        }
+      ]
+    }
+  },
+  "system": "dev",
+  "chapterLabel": "Chapter"
 }
