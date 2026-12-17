@@ -473,13 +473,46 @@ When the matter is declared to be so, or at least when it seems in the Speaker's
 
 When it is neither declared to be so, nor seems immediately in the Speaker's power to have it so; then he can do no more in words but make out the expression of his will to him that hath the thing in his power; namely to
 
-+-----+---+----------+---+----+---+-------------+---+
-| his | { | Superior | } | by | { | Petition,   | } |
-|     +---+----------+---+    +---+-------------+---+
-|     | { | Equal    | } |    | { | Persuasion, | } |
-|     +---+----------+---+    +---+-------------+---+
-|     | { | Inferior | } |    | { | Command.    | } |
-+-----+---+----------+---+----+---+-------------+---+
+<table style="width:72%;">
+<colgroup>
+<col style="width: 8%" />
+<col style="width: 5%" />
+<col style="width: 15%" />
+<col style="width: 5%" />
+<col style="width: 6%" />
+<col style="width: 5%" />
+<col style="width: 19%" />
+<col style="width: 5%" />
+</colgroup>
+<tbody>
+<tr>
+<td rowspan="3">his</td>
+<td>{</td>
+<td>Superior</td>
+<td>}</td>
+<td rowspan="3">by</td>
+<td>{</td>
+<td>Petition,</td>
+<td>}</td>
+</tr>
+<tr>
+<td>{</td>
+<td>Equal</td>
+<td>}</td>
+<td>{</td>
+<td>Persuasion,</td>
+<td>}</td>
+</tr>
+<tr>
+<td>{</td>
+<td>Inferior</td>
+<td>}</td>
+<td>{</td>
+<td>Command.</td>
+<td>}</td>
+</tr>
+</tbody>
+</table>
 
 And the manner of these affecting the Copula, (Be it so, or, let it be so,) is called the Imperative Mode; of which there are these three varieties very fit to be distinctly provided for. As for that other use of the Imperative Mode, when it signifies *Permission*; this may be sufficiently expressed by the *Secondary Mode* of *Liberty*; You *may* do it.
 
@@ -491,37 +524,133 @@ Then a thing seems to be left *Contingent*, when the Speaker expresses only the 
 
 1\. The *Possibility* of a thing depends upon the power of its cause; and may be expressed
 
-+------+---+---------------+---+-----------------+---+----------+
-| when | { | *Absolute*    | } | by the Particle | { | *Can*,   |
-|      +---+---------------+---+                 +---+----------+
-|      | { | *Conditional* | } |                 | { | *Could*. |
-+------+---+---------------+---+-----------------+---+----------+
+<table style="width:88%;">
+<colgroup>
+<col style="width: 9%" />
+<col style="width: 5%" />
+<col style="width: 22%" />
+<col style="width: 5%" />
+<col style="width: 25%" />
+<col style="width: 5%" />
+<col style="width: 15%" />
+</colgroup>
+<tbody>
+<tr>
+<td rowspan="2">when</td>
+<td>{</td>
+<td><em>Absolute</em></td>
+<td>}</td>
+<td rowspan="2">by the Particle</td>
+<td>{</td>
+<td><em>Can</em>,</td>
+</tr>
+<tr>
+<td>{</td>
+<td><em>Conditional</em></td>
+<td>}</td>
+<td>{</td>
+<td><em>Could</em>.</td>
+</tr>
+</tbody>
+</table>
 
 2\. The *Liberty* of a thing depends upon a freedom from all obstacles either within or without, and is usually expressed in our language
 
-+------+---+---------------+---+-----------------+---+----------+
-| when | { | *Absolute*    | } | by the Particle | { | *May*,   |
-|      +---+---------------+---+                 +---+----------+
-|      | { | *Conditional* | } |                 | { | *Might*. |
-+------+---+---------------+---+-----------------+---+----------+
+<table style="width:88%;">
+<colgroup>
+<col style="width: 9%" />
+<col style="width: 5%" />
+<col style="width: 22%" />
+<col style="width: 5%" />
+<col style="width: 25%" />
+<col style="width: 5%" />
+<col style="width: 15%" />
+</colgroup>
+<tbody>
+<tr>
+<td rowspan="2">when</td>
+<td>{</td>
+<td><em>Absolute</em></td>
+<td>}</td>
+<td rowspan="2">by the Particle</td>
+<td>{</td>
+<td><em>May</em>,</td>
+</tr>
+<tr>
+<td>{</td>
+<td><em>Conditional</em></td>
+<td>}</td>
+<td>{</td>
+<td><em>Might</em>.</td>
+</tr>
+</tbody>
+</table>
 
 Then a thing seems to be of *Necessity*, when the Speaker expresseth the resolution of his own *will*, or some other *obligation* upon him from without.
 
 3\. The *Inclination of the Will* is expressed,
 
-+----+---+---------------+---+-----------------+---+----------+
-| if | { | *Absolute*    | } | by the Particle | { | *Will*,  |
-|    +---+---------------+---+                 +---+----------+
-|    | { | *Conditional* | } |                 | { | *Would*. |
-+----+---+---------------+---+-----------------+---+----------+
+<table style="width:86%;">
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 5%" />
+<col style="width: 22%" />
+<col style="width: 5%" />
+<col style="width: 25%" />
+<col style="width: 5%" />
+<col style="width: 15%" />
+</colgroup>
+<tbody>
+<tr>
+<td rowspan="2">if</td>
+<td>{</td>
+<td><em>Absolute</em></td>
+<td>}</td>
+<td rowspan="2">by the Particle</td>
+<td>{</td>
+<td><em>Will</em>,</td>
+</tr>
+<tr>
+<td>{</td>
+<td><em>Conditional</em></td>
+<td>}</td>
+<td>{</td>
+<td><em>Would</em>.</td>
+</tr>
+</tbody>
+</table>
 
 4\. The Necessity of a thing from some *external Obligation*, whether *Natural*, or *Moral*, which we call Duty, is expressed,
 
-+----+---+-----------------+---+-----------------+---+-----------------------------+
-| if | { | *Absolute*      | } | by the Particle | { | *Must*, *ought*, *shall*;   |
-|    +---+-----------------+---+                 +---+-----------------------------+
-|    | { | *Conditional*   | } |                 | { | *Must*, *ought*, *should*." |
-+----+---+-----------------+---+-----------------+---+-----------------------------+
+<table style="width:94%;">
+<colgroup>
+<col style="width: 5%" />
+<col style="width: 4%" />
+<col style="width: 20%" />
+<col style="width: 4%" />
+<col style="width: 20%" />
+<col style="width: 4%" />
+<col style="width: 34%" />
+</colgroup>
+<tbody>
+<tr>
+<td rowspan="2">if</td>
+<td>{</td>
+<td><em>Absolute</em></td>
+<td>}</td>
+<td rowspan="2">by the Particle</td>
+<td>{</td>
+<td><em>Must</em>, <em>ought</em>, <em>shall</em>;</td>
+</tr>
+<tr>
+<td>{</td>
+<td><em>Conditional</em></td>
+<td>}</td>
+<td>{</td>
+<td><em>Must</em>, <em>ought</em>, <em>should</em>."</td>
+</tr>
+</tbody>
+</table>
 
 See also [Hermes]{.smcap}, Book I. Chap. viii.
 :::
