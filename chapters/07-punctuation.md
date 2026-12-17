@@ -30,15 +30,42 @@ A Sentence or Member is again subdivided into Commas, or Segments; which are the
 
 The Grammarians have followed[]{#Page_158}this division of the Rhetoricians, and have appropriated to each of these distinctions its mark, or Point; which takes its name from the part of the Sentence which it is employed to distinguish; as follows:
 
-+---------------+---+----------------+---+---+
-| The Period    | } | is thus marked | { | . |
-+---------------+---+                +---+---+
-| The Colon     | } |                | { | : |
-+---------------+---+                +---+---+
-| The Semicolon | } |                | { | ; |
-+---------------+---+                +---+---+
-| The Comma     | } |                | { | , |
-+---------------+---+----------------+---+---+
+<table style="width:62%;">
+<colgroup>
+<col style="width: 22%" />
+<col style="width: 5%" />
+<col style="width: 23%" />
+<col style="width: 5%" />
+<col style="width: 5%" />
+</colgroup>
+<tbody>
+<tr>
+<td>The Period</td>
+<td>}</td>
+<td rowspan="4">is thus marked</td>
+<td>{</td>
+<td>.</td>
+</tr>
+<tr>
+<td>The Colon</td>
+<td>}</td>
+<td>{</td>
+<td>:</td>
+</tr>
+<tr>
+<td>The Semicolon</td>
+<td>}</td>
+<td>{</td>
+<td>;</td>
+</tr>
+<tr>
+<td>The Comma</td>
+<td>}</td>
+<td>{</td>
+<td>,</td>
+</tr>
+</tbody>
+</table>
 
 The proportional quantity or time of the Points with respect to one another is determined by the following general rule: The Period is a pause in quantity or duration double of the Colon; the Colon is double of the Semicolon; and the Semicolon is double of the Comma. So that they are in the same proportion to one another as the Semibrief, the Minim, the Crotchet, and the Quaver, in Music. The precise quantity or duration of each[]{#Page_159}Pause or Note cannot be defined; for that varies with the Time; and both in Discourse and Music the same Composition may be rehearsed in a quicker or a slower Time: but in Music the proportion between the Notes remains ever the same; and in Discourse, if the Doctrine of Punctuation were exact, the proportion between the Pauses would be ever invariable.
 
@@ -174,13 +201,36 @@ In all cases the proportion of the several Points in respect to one another is r
 
 Beside the Points which mark the pauses in discourse, there are others which denote a different[]{#Page_172}modulation of the voice in correspondence with the sense. These are
 
-+-------------------------+---+-------------+---+----+
-| The Interrogation Point | } | thus marked | { | ?  |
-+-------------------------+---+             +---+----+
-| The Exclamation Point   | } |             | { | !  |
-+-------------------------+---+             +---+----+
-| The Parenthesis         | } |             | { | () |
-+-------------------------+---+-------------+---+----+
+<table style="width:73%;">
+<colgroup>
+<col style="width: 36%" />
+<col style="width: 5%" />
+<col style="width: 19%" />
+<col style="width: 5%" />
+<col style="width: 6%" />
+</colgroup>
+<tbody>
+<tr>
+<td>The Interrogation Point</td>
+<td>}</td>
+<td rowspan="3">thus marked</td>
+<td>{</td>
+<td>?</td>
+</tr>
+<tr>
+<td>The Exclamation Point</td>
+<td>}</td>
+<td>{</td>
+<td>!</td>
+</tr>
+<tr>
+<td>The Parenthesis</td>
+<td>}</td>
+<td>{</td>
+<td>()</td>
+</tr>
+</tbody>
+</table>
 
 The Interrogation and Exclamation Points are sufficiently explained by their names: they are indeterminate as to their quantity or time, and may be equivalent in that respect to a Semicolon, a Colon, or a Period, as the sense requires. They mark an Elevation of the voice.
 
